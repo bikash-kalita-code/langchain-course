@@ -1,0 +1,20 @@
+.python-version
+  h_5b99b7c0a95f1c 1
+pyproject.toml
+  h_5b99b7c0a95f1c 1-20
+src/langchain_course/__init__.py
+  h_5b99b7c0a95f1c 1-2
+uv.lock
+  h_5b99b7c0a95f1c 1-1636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dd8e0d41b230d38c7676d9284e08568783a59203",
+  "prompts": {},
+  "humans": {
+    "h_5b99b7c0a95f1c": {
+      "author": "Bikash Kalita <bikashkalita@192.168.1.27>"
+    }
+  }
+}
