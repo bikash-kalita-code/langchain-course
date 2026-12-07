@@ -10,7 +10,7 @@ import ollama
 from langsmith import traceable
 
 MAX_ITERATIONS = 10
-MODEL = "qwen3:5"
+MODEL = "qwen3.5"
 
 
 # --- Tools (LangChain @tool decorator) ---
